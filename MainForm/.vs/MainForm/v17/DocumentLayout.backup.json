@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai09.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai09.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai09.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai09.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai09.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai09.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai08.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai08.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai08.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai07.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai07.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai06.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai06.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai07.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|c:\\users\\babyt\\onedrive\\attachments\\lab01\\mainform\\lab01bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai06.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai05.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai05.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai04.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai04.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai04.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai02.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai02.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|MainForm||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\lab01bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:lab01bai01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{319398C1-FA99-4460-BECF-864B1D00D322}|MainForm.csproj|solutionrelative:mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab01Bai09.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai09.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.Designer.cs",
+              "RelativeToolTip": "Lab01Bai09.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:46:40.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lab01Bai09.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.cs",
+              "RelativeDocumentMoniker": "Lab01Bai09.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.cs",
+              "RelativeToolTip": "Lab01Bai09.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwBwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:46:15.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Lab01Bai09.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.cs",
+              "RelativeDocumentMoniker": "Lab01Bai09.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai09.cs [Design]",
+              "RelativeToolTip": "Lab01Bai09.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:38:13.692Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lab01Bai08.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai08.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.Designer.cs",
+              "RelativeToolTip": "Lab01Bai08.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAiwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:25:57.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:05:39.7Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAUwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:31:48.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Lab01Bai08.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.cs",
+              "RelativeDocumentMoniker": "Lab01Bai08.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.cs",
+              "RelativeToolTip": "Lab01Bai08.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:25:40.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Lab01Bai08.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.cs",
+              "RelativeDocumentMoniker": "Lab01Bai08.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai08.cs [Design]",
+              "RelativeToolTip": "Lab01Bai08.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:09:12.322Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Lab01Bai07.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.cs",
+              "RelativeDocumentMoniker": "Lab01Bai07.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.cs [Design]",
+              "RelativeToolTip": "Lab01Bai07.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:59:14.95Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Lab01Bai07.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai07.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.Designer.cs",
+              "RelativeToolTip": "Lab01Bai07.Designer.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:05:24.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Lab01Bai07.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.cs",
+              "RelativeDocumentMoniker": "Lab01Bai07.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai07.cs",
+              "RelativeToolTip": "Lab01Bai07.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAUwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:01:22.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Lab01Bai06.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai06.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.Designer.cs",
+              "RelativeToolTip": "Lab01Bai06.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:10:20.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Lab01Bai06.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.cs",
+              "RelativeDocumentMoniker": "Lab01Bai06.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.cs",
+              "RelativeToolTip": "Lab01Bai06.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:44:55.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Lab01Bai06.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.cs",
+              "RelativeDocumentMoniker": "Lab01Bai06.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai06.cs [Design]",
+              "RelativeToolTip": "Lab01Bai06.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:41:30.208Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAwGIAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:27:26.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Lab01Bai05.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai05.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.Designer.cs",
+              "RelativeToolTip": "Lab01Bai05.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:14:32.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Lab01Bai05.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.cs",
+              "RelativeDocumentMoniker": "Lab01Bai05.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.cs",
+              "RelativeToolTip": "Lab01Bai05.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAswHoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:13:03.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Lab01Bai05.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.cs",
+              "RelativeDocumentMoniker": "Lab01Bai05.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai05.cs [Design]",
+              "RelativeToolTip": "Lab01Bai05.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:46:43.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Lab01Bai04.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai04.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.Designer.cs",
+              "RelativeToolTip": "Lab01Bai04.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:37:47.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Lab01Bai04.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.cs",
+              "RelativeDocumentMoniker": "Lab01Bai04.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.cs [Design]",
+              "RelativeToolTip": "Lab01Bai04.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:29:11.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Lab01Bai04.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.cs",
+              "RelativeDocumentMoniker": "Lab01Bai04.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai04.cs",
+              "RelativeToolTip": "Lab01Bai04.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:36:20.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Lab01Bai03.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.cs",
+              "RelativeDocumentMoniker": "Lab01Bai03.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.cs [Design]",
+              "RelativeToolTip": "Lab01Bai03.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T18:13:02.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Lab01Bai03.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.cs",
+              "RelativeDocumentMoniker": "Lab01Bai03.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.cs",
+              "RelativeToolTip": "Lab01Bai03.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvzsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:12:21.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Lab01Bai03.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai03.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai03.Designer.cs",
+              "RelativeToolTip": "Lab01Bai03.Designer.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAUwGkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:20:20.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Lab01Bai02.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.cs",
+              "RelativeDocumentMoniker": "Lab01Bai02.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.cs [Design]",
+              "RelativeToolTip": "Lab01Bai02.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:27:40.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Lab01Bai02.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.Designer.cs",
+              "RelativeDocumentMoniker": "Lab01Bai02.Designer.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.Designer.cs",
+              "RelativeToolTip": "Lab01Bai02.Designer.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwH8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:54:05.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Lab01Bai02.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.cs",
+              "RelativeDocumentMoniker": "Lab01Bai02.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai02.cs",
+              "RelativeToolTip": "Lab01Bai02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T17:29:30.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Lab01Bai01.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai01.cs",
+              "RelativeDocumentMoniker": "Lab01Bai01.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai01.cs",
+              "RelativeToolTip": "Lab01Bai01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:23:54.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Lab01Bai01.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai01.cs",
+              "RelativeDocumentMoniker": "Lab01Bai01.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Lab01Bai01.cs [Design]",
+              "RelativeToolTip": "Lab01Bai01.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:09:21.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T16:27:39.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MainForm",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\MainForm.csproj",
+              "RelativeDocumentMoniker": "MainForm.csproj",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\MainForm.csproj",
+              "RelativeToolTip": "MainForm.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-06T16:07:11.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-06T16:28:11.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\MainForm.resx",
+              "RelativeDocumentMoniker": "MainForm.resx",
+              "ToolTip": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\MainForm\\MainForm.resx",
+              "RelativeToolTip": "MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-06T16:27:29.631Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

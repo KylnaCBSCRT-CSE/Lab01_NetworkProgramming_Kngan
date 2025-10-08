@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Lab01Mainform": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

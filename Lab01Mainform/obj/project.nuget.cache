@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jJGHxiP6T6E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\babyt\\OneDrive\\Attachments\\Lab01\\Lab01Mainform\\Lab01Mainform.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\babyt\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.22.1\\microsoft.visualstudio.azure.containers.tools.targets.1.22.1.nupkg.sha512"
+  ],
+  "logs": []
+}
